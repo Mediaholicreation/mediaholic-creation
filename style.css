@@ -1,0 +1,217 @@
+/* RESET + GLOBAL */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+  transition: all 0.3s ease;
+}
+
+body {
+  background: #000;
+  color: #fff;
+  line-height: 1.6;
+}
+
+/* HEADER */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 10%;
+  background: #000;
+  border-bottom: 1px solid #222;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+nav a {
+  margin-left: 25px;
+  color: #fff;
+  text-decoration: none;
+  position: relative;
+}
+
+/* NAV UNDERLINE */
+nav a::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 2px;
+  left: 0;
+  bottom: -6px;
+  background: #fff;
+}
+
+nav a:hover::after {
+  width: 100%;
+}
+
+/* HERO */
+.hero {
+  height: 90vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+ 
+.hero h2 {
+  font-size: 48px;
+  animation: slideDown 1.2s ease forwards;
+}
+
+.hero span {
+  color: #ffffff;
+}
+
+.hero p {
+  margin-top: 10px;
+  font-size: 18px;
+  color: #ffffff;
+  animation: fadeIn 1.8s ease forwards;
+}
+
+
+.hero-content {
+  animation: fadeSection 1.5s ease forwards;
+}
+
+
+.btn {
+  margin-top: 30px;
+  padding: 12px 30px;
+  border: 1px solid hsl(0, 0%, 100%);
+  color: #fff;
+  text-decoration: none;
+  position: relative;
+  overflow: hidden;
+  animation: slideUp 2.3s ease forwards;
+}
+
+/* BUTTON GLOW */
+.btn::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: rgba(255,255,255,0.15);
+}
+
+.btn:hover::after {
+  left: 100%;
+}
+
+/* SECTIONS */
+.section {
+  padding: 80px 10%;
+  text-align: center;
+}
+
+.section h2 {
+  font-size: 36px;
+  margin-bottom: 20px;
+}
+
+.section p {
+  color: #ffffff;
+}
+
+/* PROJECTS */
+.projects {
+  margin-top: 40px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+}
+
+.card {
+  background: #111;
+  padding: 25px;
+  border: 1px solid #222;
+  border-radius: 10px;
+}
+
+.card:hover {
+  transform: translateY(-12px) scale(1.02);
+  box-shadow: 0 20px 40px rgba(255,255,255,0.05);
+}
+
+/* SKILLS */
+.skills {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.skills li {
+  border: 1px solid #fff;
+  padding: 10px 20px;
+  border-radius: 25px;
+}
+
+.skills li:hover {
+  background: #fff;
+  color: #000;
+  transform: scale(1.1);
+}
+
+/* FOOTER */
+footer {
+  border-top: 1px solid #222;
+  padding: 20px;
+  text-align: center;
+  color: #777;
+}
+
+/* FADE-IN */
+.fade-in {
+  animation: fadeSection 1.5s ease forwards;
+}
+
+/* KEYFRAMES */
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes fadeSection {
+  from {
+    opacity: 0;
+    transform: translateY(50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

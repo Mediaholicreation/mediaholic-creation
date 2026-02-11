@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mediaholic Creation</title>
+  <link rel="icon" type="image/png" href="mc.png">
+  <style>
+    /* --- GLOBAL STYLES --- */
+    html { scroll-behavior: smooth; }
+    body { 
+      margin: 0; 
+      font-family: 'Segoe UI', Arial, sans-serif; 
+      background: #000; 
+      color: #fff; 
+      line-height: 1.6;
+    }
+
+    /* --- RESPONSIVE HEADER --- */
+    header {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0 10%;
+      height: 80px;
+      background: rgba(0, 0, 0, 0.9);
+      backdrop-filter: blur(10px);
+      z-index: 1000;
+      box-sizing: border-box;
+      border-bottom: 1px solid #222;
+    }
+
+    .logo { font-size: 1.4rem; font-weight: bold; letter-spacing: 1px; }
+    
+    nav { display: flex; gap: 25px; }
+    nav a { 
+      color: #fff; 
+      text-decoration: none; 
+      font-size: 0.85rem; 
+      text-transform: uppercase; 
+      letter-spacing: 1px;
+      transition: opacity 0.3s;
+    }
+    nav a:hover { opacity: 0.6; }
+
+    /* --- HERO & PROJECT SECTIONS --- */
+    .hero {
+      position: relative;
+      height: 100vh; 
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      background-attachment: fixed; /* Parallax Effect */
+    }
+
+    /* Dark Overlay for Readability */
+    .hero::before {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; width: 100%; height: 100%;
+      background: rgba(0, 0, 0, 0.45); 
+      z-index: 1;
+    }
+
+    .hero h2, .hero p, .hero .btn { position: relative; z-index: 2; margin: 10px; }
+    .hero h2 { font-size: 3rem; text-transform: uppercase; letter-spacing: 4px; }
+
+    /* --- RECTANGLE BORDER BUTTON --- */
+    .btn {
+      padding: 14px 35px;
+      background: transparent;
+      color: #fff; 
+      text-decoration: none;
+      font-weight: bold;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      border: 2px solid #fff;
+      border-radius: 0; /* Sharp rectangle */
+      transition: all 0.3s ease;
+      margin-top: 20px;
+    }
+
+    .btn:hover {
+      background: #fff;
+      color: #000;
+    }
+
+    /* Background Images */
+    .main-hero { background-image: url('mcreation.jpg'); }
+    #project1 { background-image: url('pro1.jpg'); }
+    #project2 { background-image: url('pro2.jpg'); }
+    #project3 { background-image: url('pro3.jpg'); }
+    #about { background-image: url('aus.jpg'); }
+
+    /* --- TEXT SECTIONS --- */
+    .section { 
+      padding: 100px 15%; 
+      text-align: center; 
+      background: #000;
+    }
+    .section h2 { font-size: 2rem; text-transform: uppercase; letter-spacing: 3px; margin-bottom: 20px; }
+
+    /* --- CONTACT SECTION --- */
+    #contact {
+      background: #0a0a0a;
+      border-top: 1px solid #222;
+    }
+    .social-links { margin: 30px 0; }
+    .social-links a { color: #fff; text-decoration: none; margin: 0 15px; font-size: 0.9rem; opacity: 0.7; }
+    .social-links a:hover { opacity: 1; border-bottom: 1px solid #fff; }
+
+    /* --- MOBILE RESPONSIVE FIXES --- */
+    @media (max-width: 768px) {
+      header {
+        height: auto;
+        flex-direction: column;
+        padding: 20px 5%;
+        gap: 15px;
+      }
+      
+      nav { gap: 15px; }
+      
+      .hero { 
+        background-attachment: scroll; /* Fixes glitchy scroll on phones */
+      }
+
+      .hero h2 { font-size: 1.8rem; }
+      
+      .section { padding: 80px 8%; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">MEDIAHOLIC CREATION</div>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero main-hero">
+    <h2>Mediaholic Creation</h2>
+    <p>Professional Photography & Visual Arts</p>
+    <a href="#projects" class="btn">View</a>
+  </section>
+
+  <section id="about" class="section">
+    <h2>About Us</h2>
+    <p>Our mission is to transform your special moments into timeless images you’ll cherish forever. Based in Adelaide, we specialize in capturing the essence of every story through our lens.</p>
+  </section>
+
+  <div id="projects">
+    <section id="project1" class="hero">
+      <h2>Project 1</h2>
+      <p>Cinematic Collection</p>
+      <a href="project1.html" class="btn">View</a>
+    </section>
+
+    <section id="project2" class="hero">
+      <h2>Project 2</h2>
+      <p>Portrait Gallery</p>
+      <a href="project2.html" class="btn">View</a>
+    </section>
+
+    <section id="project3" class="hero">
+      <h2>Project 3</h2>
+      <p>Landscape Series</p>
+      <a href="project3.html" class="btn">View</a>
+    </section>
+  </div>
+
+  <section id="contact" class="section">
+    <h2>Contact</h2>
+    <p>Ready to start your next project?</p>
+    <p><strong>@mediaholic_creation</strong><br>Adelaide, SA, Australia</p>
+    
+    <div class="social-links">
+      <a href="#">Instagram</a>
+      <a href="#">Facebook</a>
+    </div>
+  </section>
+
+  <footer style="text-align: center; padding: 40px; color: #444; font-size: 0.8rem; border-top: 1px solid #111;">
+    <p>© 2026 Mediaholic Creation</p>
+  </footer>
+
+</body>
+</html>
